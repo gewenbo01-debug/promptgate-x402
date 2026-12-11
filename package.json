@@ -1,0 +1,29 @@
+{
+  "name": "promptgate-x402",
+  "version": "1.0.0",
+  "description": "Indirect Prompt Injection Firewall & Issue/PR/Markdown Sanitizer (GitLab/GitHub issue hidden directives, Unicode Tag smuggling, CSS cloaking, shareable reports, CLI, Remote MCP & x402 Base USDC).",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "promptgate-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "prompt-injection",
+    "indirect-prompt-injection",
+    "gitlab-prompt-injection",
+    "unicode-smuggling",
+    "mcp-security",
+    "ai-firewall",
+    "x402",
+    "mcp"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

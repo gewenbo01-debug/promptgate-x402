@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/promptgate-x402",
+  "title": "PromptGate x402 — Indirect Prompt Injection Firewall & Sanitizer",
+  "description": "Scan & sanitize GitLab/GitHub issues, Markdown, and web context against indirect prompt injection.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/promptgate-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://promptgate.psyverse.fun/mcp"
+    }
+  ]
+}
