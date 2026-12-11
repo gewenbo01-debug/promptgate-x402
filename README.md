@@ -1,5 +1,7 @@
 # PromptGate x402
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-promptgate-x402-b4a3449e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-promptgate-x402-b4a3449e)
+
 Deterministic 14-rule **Indirect Prompt Injection Firewall & Issue/PR/Markdown Sanitizer** for Claude Code, Cursor, Codex, OpenClaw, MCP fetchers, and CI pipelines.
 
 Detects and deterministically strips hidden GitLab/GitHub issue directives (`<!-- ... -->`), invisible Unicode Tag smuggling (`U+E0000–U+E007F`), Bidi overrides, CSS cloaked blocks (`display:none`), role-delimiter spoofing, pipe-to-shell coercion, and secret lures in under 20ms with zero LLM calls.
